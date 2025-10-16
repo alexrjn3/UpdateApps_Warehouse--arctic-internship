@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "sSHcBuoo0ZFfOcSZfyqIo/ekHy3l8uTw5q6tBX4m4hxr8oBd+C7bIKB0SOx2Dd7S1S3F2YM4cu0xePW2efOeyg==",
+  "success": true,
+  "projectFilePath": "D:\\Alex\\alex_proiect\\arctic proiect\\arctic\\UpdateApp1\\UpdateApp1\\UpdateApp1.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Alex Marius\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.27\\microsoft.windowsdesktop.app.ref.6.0.27.nupkg.sha512",
+    "C:\\Users\\Alex Marius\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.27\\microsoft.netcore.app.ref.6.0.27.nupkg.sha512",
+    "C:\\Users\\Alex Marius\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.27\\microsoft.aspnetcore.app.ref.6.0.27.nupkg.sha512",
+    "C:\\Users\\Alex Marius\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.27\\microsoft.netcore.app.host.win-x64.6.0.27.nupkg.sha512"
+  ],
+  "logs": []
+}

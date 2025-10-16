@@ -1,0 +1,15 @@
+D:\Work\VS projects\UpdateApp1\UpdateApp1\bin\Debug\net6.0\UpdateApp1.exe
+D:\Work\VS projects\UpdateApp1\UpdateApp1\bin\Debug\net6.0\UpdateApp1.deps.json
+D:\Work\VS projects\UpdateApp1\UpdateApp1\bin\Debug\net6.0\UpdateApp1.runtimeconfig.json
+D:\Work\VS projects\UpdateApp1\UpdateApp1\bin\Debug\net6.0\UpdateApp1.dll
+D:\Work\VS projects\UpdateApp1\UpdateApp1\bin\Debug\net6.0\UpdateApp1.pdb
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.csproj.AssemblyReference.cache
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.AssemblyInfoInputs.cache
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.AssemblyInfo.cs
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.csproj.CoreCompileInputs.cache
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.dll
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\refint\UpdateApp1.dll
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.pdb
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\UpdateApp1.genruntimeconfig.cache
+D:\Work\VS projects\UpdateApp1\UpdateApp1\obj\Debug\net6.0\ref\UpdateApp1.dll
